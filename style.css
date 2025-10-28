@@ -1,0 +1,225 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f8fa;
+    color: #222;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 48px 16px 48px;
+    background: none;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+.dot {
+    width: 13px;
+    height: 12px;
+    background: #5b59ee;
+    border-radius: 50%;
+    margin-right: 14px;
+}
+.name-main {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-right: 14px;
+}
+.subtitle {
+    margin-top: 7.5px;
+    font-size: 1rem;
+    color: #888;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 24px;
+}
+nav a {
+    color: #111;
+    text-decoration: none;
+    font-size: 1rem;
+    padding-bottom: 2px;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+nav a:hover, nav a.active {
+    border-color: #53d7e7;
+}
+
+/* Main Section (Intro/Profile) */
+.intro-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 42px;
+    gap: 48px;
+}
+
+.profile-pic {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 6px 36px #0002;
+    border: 6px solid #fff;
+    background: #e9ecef;
+}
+
+.intro-content {
+    max-width: 520px;
+}
+
+.intro-content h2 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #151515;
+    letter-spacing: -1px;
+}
+
+.intro-content h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 14px;
+    color: #222;
+    opacity: 0.6;
+}
+.intro-content p {
+    font-size: 1.06rem;
+    color: #444;
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+
+.circle-links {
+    display: flex;
+    gap: 18px;
+}
+.circle-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    font-size: 1.09rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: box-shadow 0.15s, background 0.15s;
+    box-shadow: 0 4px 20px #0001;
+    color: #232323;
+}
+.circle-btn.green { background: #d7f7a5; }
+.circle-btn.orange { background: #f7c04a; }
+.circle-btn.blue { background: #afeff7; }
+.circle-btn.grey { background: #dadee3; color: #212121; }
+
+.circle-btn:hover {
+    box-shadow: 0 6px 36px #0002;
+    background: #e4e6e7;
+}
+
+/* Section Headings & Content */
+.content-section {
+    max-width: 700px;
+    margin: 60px auto 0 auto;
+    padding: 32px 0;
+}
+.content-section h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 22px;
+    color: #202124;
+}
+
+/* Skills and Projects styling */
+.skills-list, .project-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 26px;
+}
+.skills-list li, .project-list li {
+    background: #f2f3f8;
+    padding: 12px 22px;
+    border-radius: 99px;
+    font-size: 1rem;
+    box-shadow: 0 2px 12px #0001;
+}
+
+/* Contact Form */
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 370px;
+}
+#contactForm input, #contactForm textarea {
+    font-size: 1rem;
+    padding: 10px 15px;
+    border: 1.5px solid #bbc9d1;
+    border-radius: 10px;
+    background: #f5f7fa;
+    outline: none;
+    transition: border-color 0.2s;
+}
+#contactForm input:focus, #contactForm textarea:focus {
+    border-color: #82e2e6;
+}
+#contactForm button {
+    background: #8d8bfa;
+    color: #123;
+    font-weight: bold;
+    padding: 12px 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.07rem;
+    cursor: pointer;
+    transition: background 0.18s;
+}
+#contactForm button:hover {
+    background: #2cc9db;
+    color: #fff;
+}
+.form-status {
+    margin-top: 6px;
+    height: 18px;
+    font-size: 0.99rem;
+    color: #128362;
+}
+
+@media (max-width: 880px) {
+    .intro-section {
+        flex-direction: column;
+        gap: 28px;
+    }
+    .content-section {
+        padding: 28px 18px;
+    }
+    header {
+        padding: 20px 12px 10px 19px;
+    }
+}
+.site-footer {
+    text-align: center;
+    font-size: 1rem;
+    color: #888;
+    padding: 20px 0 14px 0;
+    background: none;
+    letter-spacing: 0.2px;
+}
